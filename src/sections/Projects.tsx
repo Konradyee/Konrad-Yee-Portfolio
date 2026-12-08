@@ -32,6 +32,17 @@ const civilEngineeringProjects: Project[] = [
     ],
     tags: ['Steel Design', 'Structural Analysis', 'NBCC 2020', 'CSA S16-24', 'Gravity Systems', 'Braced Frames', 'Moment Frames', 'Connection Design'],
   },
+  {
+    title: 'TimberFever 2026 - Pollinator Landing',
+    category: 'Timber Design / Collaborative Design-Build',
+    introduction: [
+      'TimberFever 2026 was a multidisciplinary design-build competition that brought together architecture and engineering students to develop and construct a full-scale timber structure. The 2026 theme, Pollinator Landing, challenged participants to explore how timber structures could support pollinators, particularly bees, while creating functional spaces for people within urban environments. The design concept emphasized the importance of biodiversity, food security, and sustainable urban development, encouraging the integration of pollinator-friendly planting, including native wildflowers, into the built environment. The competition extended beyond conventional structural design by requiring participants to consider the relationship between material selection, constructability, environmental sustainability, and community use.',
+      'My involvement in TimberFever included contributing to the overall design and participating in the hands-on construction of the proposed structure. Working alongside other students, I gained practical experience translating a design concept into a physical structure through collaborative problem-solving and manual construction work. This required an appreciation for the practical challenges associated with timber construction, including material handling, assembly, and the coordination of different construction tasks. The experience demonstrated the importance of considering constructability alongside design objectives and strengthened my understanding of how engineering principles are applied outside a traditional classroom environment. It also developed my appreciation for sustainable construction and the role civil engineers can play in creating structures that serve communities while supporting the surrounding natural environment.'
+    ],
+    tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
+    fileUrl: 'https://timberfever.com/',
+    fileType: 'website',
+  },
 
   
   {
@@ -178,17 +189,6 @@ const civilEngineeringProjects: Project[] = [
 // -----------------------------------------------------------------------------
 
 const otherProjects: Project[] = [
-  {
-    title: 'TimberFever 2026 - Pollinator Landing',
-    category: 'Timber Design / Collaborative Design-Build',
-    introduction: [
-      'TimberFever 2026 was a multidisciplinary design-build competition that brought together architecture and engineering students to develop and construct a full-scale timber structure. The 2026 theme, Pollinator Landing, challenged participants to explore how timber structures could support pollinators, particularly bees, while creating functional spaces for people within urban environments. The design concept emphasized the importance of biodiversity, food security, and sustainable urban development, encouraging the integration of pollinator-friendly planting, including native wildflowers, into the built environment. The competition extended beyond conventional structural design by requiring participants to consider the relationship between material selection, constructability, environmental sustainability, and community use.',
-      'My involvement in TimberFever included contributing to the overall design and participating in the hands-on construction of the proposed structure. Working alongside other students, I gained practical experience translating a design concept into a physical structure through collaborative problem-solving and manual construction work. This required an appreciation for the practical challenges associated with timber construction, including material handling, assembly, and the coordination of different construction tasks. The experience demonstrated the importance of considering constructability alongside design objectives and strengthened my understanding of how engineering principles are applied outside a traditional classroom environment. It also developed my appreciation for sustainable construction and the role civil engineers can play in creating structures that serve communities while supporting the surrounding natural environment.'
-    ],
-    tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
-    fileUrl: 'https://timberfever.com/',
-    fileType: 'website',
-  },
   {
     title: 'Etching Press Modular Cart System',
     category: 'Mechanical / Structural Design',
@@ -510,26 +510,25 @@ const Projects = () => {
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
               The civil engineering projects form the core of this portfolio.
-              They include work on pedestrian and bridge infrastructure,
-              watershed and precipitation analysis, geological modelling,
-              structural design, steel building design, site observation,
+              They include work on steel building design, timber design-build
+              experience, pedestrian and bridge infrastructure, watershed and
+              precipitation analysis, geological modelling, site planning,
               construction safety, and urban resource systems. The CIV312
-              Steel and Timber Design term project adds a building-scale
-              structural design example, covering gravity systems, lateral
-              frames, member selection, and steel connections under Canadian
-              design standards.
+              Steel and Timber Design term project demonstrates building-scale
+              structural design, including roof-truss calculations, gravity
+              systems, lateral frames, and the broader coordination of a steel
+              building design. TimberFever 2026 adds a practical construction
+              perspective through its Pollinator Landing theme, connecting
+              timber construction with bee habitat, urban biodiversity,
+              accessibility, and community use.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
               The additional engineering projects broaden this picture through
               examples from mechanical and structural design, materials
               selection, manufacturing, environmental communication,
-              robotics, and research. The Other Engineering Projects section
-              also includes TimberFever 2026 and its Pollinator Landing theme,
-              which linked timber construction with bee habitat, urban
-              biodiversity, accessibility, and community use. Together, these
-              experiences develop transferable abilities such as modelling,
-              analysis,
-              design iteration, fabrication, problem-solving, and technical
+              robotics, and research. Together, these experiences develop
+              transferable abilities such as modelling, analysis, design
+              iteration, fabrication, problem-solving, and technical
               communication. The portfolio is intended to show both the range
               of topics explored and the common engineering habits that connect
               them: defining requirements, evaluating alternatives,
