@@ -26,25 +26,13 @@ const civilEngineeringProjects: Project[] = [
     title: 'Steel Building Design - CIV312 Steel and Timber Design',
     category: 'Structural Engineering / Steel Building Design',
     introduction: [
-"As part of CIV312 – Steel and Timber Design at the University of Toronto, I am completing a structural engineering term project involving the design of a two-storey steel office building located in Québec City, Québec. The proposed building incorporates office spaces, a large open area for conferences and exhibitions, and a rooftop patio intended for recreational use and corporate events. The objective of the project is to develop a structural design that safely accommodates the building's intended functions while accounting for the different structural systems and loading conditions throughout the building. This requires consideration of both gravity-load-carrying elements and lateral-load-resisting systems, providing an opportunity to apply structural analysis and steel design principles to a comprehensive building design problem."
-
-"My work on this project has involved contributing to the overall structural design, with particular attention to completing structural calculations for the roof trusses and evaluating the forces acting within their individual members. These calculations require an understanding of load transfer, member behaviour, and the structural performance of truss systems. In addition to the truss analysis, I have contributed to the broader building design process, considering how the different structural components work together to provide stability and safely transfer loads to the foundations. The project incorporates the application of Canadian design standards, including the National Building Code of Canada 2020 and CSA S16-24, when evaluating structural requirements. Through this work, I am developing my ability to perform structural calculations, interpret engineering requirements, and apply analytical reasoning to practical building design. The experience has strengthened my understanding of steel structures and the coordination required to develop a complete and technically sound structural design."
+"As part of CIV312 – Steel and Timber Design at the University of Toronto, I am completing a structural engineering term project involving the design of a two-storey steel office building located in Québec City, Québec. The proposed building incorporates office spaces, a large open area for conferences and exhibitions, and a rooftop patio intended for recreational use and corporate events. The objective of the project is to develop a structural design that safely accommodates the building's intended functions while accounting for the different structural systems and loading conditions throughout the building. This requires consideration of both gravity-load-carrying elements and lateral-load-resisting systems, providing an opportunity to apply structural analysis and steel design principles to a comprehensive building design problem.",
+      "My work on this project has involved contributing to the overall structural design, with particular attention to completing structural calculations for the roof trusses and evaluating the forces acting within their individual members. These calculations require an understanding of load transfer, member behaviour, and the structural performance of truss systems. In addition to the truss analysis, I have contributed to the broader building design process, considering how the different structural components work together to provide stability and safely transfer loads to the foundations. The project incorporates the application of Canadian design standards, including the National Building Code of Canada 2020 and CSA S16-24, when evaluating structural requirements. Through this work, I am developing my ability to perform structural calculations, interpret engineering requirements, and apply analytical reasoning to practical building design. The experience has strengthened my understanding of steel structures and the coordination required to develop a complete and technically sound structural design."
     
     ],
     tags: ['Steel Design', 'Structural Analysis', 'NBCC 2020', 'CSA S16-24', 'Gravity Systems', 'Braced Frames', 'Moment Frames', 'Connection Design'],
   },
-  {
-    title: 'TimberFever 2026 - Pollinator Landing',
-    category: 'Timber Design / Collaborative Design-Build',
-    introduction: ["TimberFever 2026 was a multidisciplinary design-build competition that brought together architecture and engineering students to develop and construct a full-scale timber structure. The 2026 theme, Pollinator Landing, challenged participants to explore how timber structures could support pollinators, particularly bees, while creating functional spaces for people within urban environments. The design concept emphasized the importance of biodiversity, food security, and sustainable urban development, encouraging the integration of pollinator-friendly planting, including native wildflowers, into the built environment. The competition extended beyond conventional structural design by requiring participants to consider the relationship between material selection, constructability, environmental sustainability, and community use."
 
-"My involvement in TimberFever included contributing to the overall design and participating in the hands-on construction of the proposed structure. Working alongside other students, I gained practical experience translating a design concept into a physical structure through collaborative problem-solving and manual construction work. This required an appreciation for the practical challenges associated with timber construction, including material handling, assembly, and the coordination of different construction tasks. The experience demonstrated the importance of considering constructability alongside design objectives and strengthened my understanding of how engineering principles are applied outside a traditional classroom environment. It also developed my appreciation for sustainable construction and the role civil engineers can play in creating structures that serve communities while supporting the surrounding natural environment."
-  ]
-      
-      tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
-    fileUrl: 'https://timberfever.com/',
-    fileType: 'website',
-  },
   
   {
     title: 'Improving Pedestrian Safety at Finch Ave W and Weston Rd',
@@ -185,10 +173,22 @@ const civilEngineeringProjects: Project[] = [
 // -----------------------------------------------------------------------------
 // OTHER ENGINEERING PROJECTS
 // These entries provide additional examples of transferable design, analysis,
-// materials, manufacturing, robotics, and technical communication experience.
+// materials, manufacturing, robotics, sustainable construction, and technical
+// communication experience.
 // -----------------------------------------------------------------------------
 
 const otherProjects: Project[] = [
+  {
+    title: 'TimberFever 2026 - Pollinator Landing',
+    category: 'Timber Design / Collaborative Design-Build',
+    introduction: [
+      'TimberFever 2026 was a multidisciplinary design-build competition that brought together architecture and engineering students to develop and construct a full-scale timber structure. The 2026 theme, Pollinator Landing, challenged participants to explore how timber structures could support pollinators, particularly bees, while creating functional spaces for people within urban environments. The design concept emphasized the importance of biodiversity, food security, and sustainable urban development, encouraging the integration of pollinator-friendly planting, including native wildflowers, into the built environment. The competition extended beyond conventional structural design by requiring participants to consider the relationship between material selection, constructability, environmental sustainability, and community use.',
+      'My involvement in TimberFever included contributing to the overall design and participating in the hands-on construction of the proposed structure. Working alongside other students, I gained practical experience translating a design concept into a physical structure through collaborative problem-solving and manual construction work. This required an appreciation for the practical challenges associated with timber construction, including material handling, assembly, and the coordination of different construction tasks. The experience demonstrated the importance of considering constructability alongside design objectives and strengthened my understanding of how engineering principles are applied outside a traditional classroom environment. It also developed my appreciation for sustainable construction and the role civil engineers can play in creating structures that serve communities while supporting the surrounding natural environment.'
+    ],
+    tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
+    fileUrl: 'https://timberfever.com/',
+    fileType: 'website',
+  },
   {
     title: 'Etching Press Modular Cart System',
     category: 'Mechanical / Structural Design',
@@ -523,11 +523,12 @@ const Projects = () => {
               The additional engineering projects broaden this picture through
               examples from mechanical and structural design, materials
               selection, manufacturing, environmental communication,
-              robotics, and research. A separate design-build section presents
-              TimberFever 2026 and its Pollinator Landing theme, which linked
-              timber construction with bee habitat, urban biodiversity,
-              accessibility, and community use. Together, these experiences
-              develop transferable abilities such as modelling, analysis,
+              robotics, and research. The Other Engineering Projects section
+              also includes TimberFever 2026 and its Pollinator Landing theme,
+              which linked timber construction with bee habitat, urban
+              biodiversity, accessibility, and community use. Together, these
+              experiences develop transferable abilities such as modelling,
+              analysis,
               design iteration, fabrication, problem-solving, and technical
               communication. The portfolio is intended to show both the range
               of topics explored and the common engineering habits that connect
@@ -569,27 +570,6 @@ const Projects = () => {
           </div>
         </div>
 
-        {/* TimberFever / design-build experience */}
-        <div className="mb-20">
-          <div className="reveal mb-9 flex items-center gap-4">
-            <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[hsl(var(--gold))] to-transparent" />
-            <h3 className="text-center text-2xl font-bold text-[hsl(var(--navy))] md:text-3xl">
-              TimberFever & Design-Build Experience
-            </h3>
-            <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[hsl(var(--gold))] to-transparent" />
-          </div>
-
-          <div className="grid items-stretch gap-7 md:grid-cols-2 lg:grid-cols-3">
-            {designBuildProjects.map((project, index) => (
-              <ProjectCard
-                key={project.title}
-                project={project}
-                index={index + civilEngineeringProjects.length}
-              />
-            ))}
-          </div>
-        </div>
-
         {/* Other engineering projects */}
         <div>
           <div className="reveal mb-9 flex items-center gap-4">
@@ -605,7 +585,7 @@ const Projects = () => {
               <ProjectCard
                 key={project.title}
                 project={project}
-                index={index + civilEngineeringProjects.length + designBuildProjects.length}
+                index={index + civilEngineeringProjects.length}
               />
             ))}
           </div>
