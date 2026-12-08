@@ -15,7 +15,7 @@ const experiences: ExperienceItem[] = [
     title: 'Bridge Design Specialist',
     company: 'Engineers in Action — University of Toronto Chapter',
     location: 'Toronto, ON',
-    period: 'Sept 2025 – Present',
+    period: 'Sept 2025 – Sept 2026',
     description: [
       'Co-led structural design of a 65.5 m suspended pedestrian bridge in Ácora, Peru, serving ~300 residents',
       'Produced full AutoCAD construction drawings, calculation packages, and contract-ready documentation',
