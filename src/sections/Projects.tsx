@@ -21,6 +21,31 @@ interface Project {
 // -----------------------------------------------------------------------------
 
 const civilEngineeringProjects: Project[] = [
+    
+    {
+    title: 'Steel Building Design - CIV312 Steel and Timber Design',
+    category: 'Structural Engineering / Steel Building Design',
+    introduction: [
+"As part of CIV312 – Steel and Timber Design at the University of Toronto, I am completing a structural engineering term project involving the design of a two-storey steel office building located in Québec City, Québec. The proposed building incorporates office spaces, a large open area for conferences and exhibitions, and a rooftop patio intended for recreational use and corporate events. The objective of the project is to develop a structural design that safely accommodates the building's intended functions while accounting for the different structural systems and loading conditions throughout the building. This requires consideration of both gravity-load-carrying elements and lateral-load-resisting systems, providing an opportunity to apply structural analysis and steel design principles to a comprehensive building design problem."
+
+"My work on this project has involved contributing to the overall structural design, with particular attention to completing structural calculations for the roof trusses and evaluating the forces acting within their individual members. These calculations require an understanding of load transfer, member behaviour, and the structural performance of truss systems. In addition to the truss analysis, I have contributed to the broader building design process, considering how the different structural components work together to provide stability and safely transfer loads to the foundations. The project incorporates the application of Canadian design standards, including the National Building Code of Canada 2020 and CSA S16-24, when evaluating structural requirements. Through this work, I am developing my ability to perform structural calculations, interpret engineering requirements, and apply analytical reasoning to practical building design. The experience has strengthened my understanding of steel structures and the coordination required to develop a complete and technically sound structural design."
+    
+    ],
+    tags: ['Steel Design', 'Structural Analysis', 'NBCC 2020', 'CSA S16-24', 'Gravity Systems', 'Braced Frames', 'Moment Frames', 'Connection Design'],
+  },
+  {
+    title: 'TimberFever 2026 - Pollinator Landing',
+    category: 'Timber Design / Collaborative Design-Build',
+    introduction: ["TimberFever 2026 was a multidisciplinary design-build competition that brought together architecture and engineering students to develop and construct a full-scale timber structure. The 2026 theme, Pollinator Landing, challenged participants to explore how timber structures could support pollinators, particularly bees, while creating functional spaces for people within urban environments. The design concept emphasized the importance of biodiversity, food security, and sustainable urban development, encouraging the integration of pollinator-friendly planting, including native wildflowers, into the built environment. The competition extended beyond conventional structural design by requiring participants to consider the relationship between material selection, constructability, environmental sustainability, and community use."
+
+"My involvement in TimberFever included contributing to the overall design and participating in the hands-on construction of the proposed structure. Working alongside other students, I gained practical experience translating a design concept into a physical structure through collaborative problem-solving and manual construction work. This required an appreciation for the practical challenges associated with timber construction, including material handling, assembly, and the coordination of different construction tasks. The experience demonstrated the importance of considering constructability alongside design objectives and strengthened my understanding of how engineering principles are applied outside a traditional classroom environment. It also developed my appreciation for sustainable construction and the role civil engineers can play in creating structures that serve communities while supporting the surrounding natural environment."
+  ]
+      
+      tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
+    fileUrl: 'https://timberfever.com/',
+    fileType: 'website',
+  },
+  
   {
     title: 'Improving Pedestrian Safety at Finch Ave W and Weston Rd',
     category: 'Transportation / Safety Engineering',
@@ -153,36 +178,9 @@ const civilEngineeringProjects: Project[] = [
     fileUrl: `${BASE}projects/Dairy Queen Islington Engineering Observation.pdf`,
     fileType: 'pdf',
   },
-  {
-    title: 'Steel Building Design - CIV312 Steel and Timber Design',
-    category: 'Structural Engineering / Steel Building Design',
-    introduction: [
-      'This term project is part of CIV312: Steel and Timber Design at the University of Toronto during Fall 2026. The project statement assigns the design of a new two-storey steel office building in Québec City, Québec. The proposed building includes office space in its central and north wings, a large open area for events and exhibitions in its south wing, and a rooftop patio intended for informal use and larger gatherings. The reference structure has an overall plan footprint of 30 m by 24 m, with a 4.0 m first storey and a 3.5 m second storey. The project provides an applied setting for using structural engineering principles to design a steel building around defined architectural functions and loading requirements.',
-      'The structural system combines gravity-load-carrying elements with separate lateral-force-resisting systems. Floor and roof loads are transferred through a one-way deck-slab system to joists, girders or trusses, columns, and ultimately the concrete foundation. The north-south lateral system uses braced frames, while the east-west system uses moment-resisting frames. The assignment requires the design to follow the National Building Code of Canada 2020 (NBCC 2020) and CSA S16-24, with specified 350W structural steel and 25 MPa foundation concrete. This creates an opportunity to connect load assessment, structural analysis, member selection, and code-based design within a coordinated building system.',
-      'The project scope includes determining dead, live, snow, and wind effects; evaluating governing load combinations; and selecting structural members for the gravity frames, braced frames, moment-resisting frames, and roof or patio trusses. The final design brief also calls for detailed design of selected beams, columns, braces, trusses, and key steel connections, including a beam-to-column shear-tab connection, a column base plate, and a brace-to-gusset-plate connection. These requirements make the project a broad exercise in structural design, engineering judgment, and technical documentation. The design process connects structural analysis with code-based member selection and the detailing of connections needed to transfer forces safely through the building system.',
-    ],
-    tags: ['Steel Design', 'Structural Analysis', 'NBCC 2020', 'CSA S16-24', 'Gravity Systems', 'Braced Frames', 'Moment Frames', 'Connection Design'],
-  },
+
 ];
 
-// -----------------------------------------------------------------------------
-// TIMBERFEVER DESIGN-BUILD EXPERIENCE
-// -----------------------------------------------------------------------------
-
-const designBuildProjects: Project[] = [
-  {
-    title: 'TimberFever 2026 - Pollinator Landing',
-    category: 'Timber Design / Collaborative Design-Build',
-    introduction: [
-      'TimberFever is an annual design-build competition that brings together architecture and engineering students from universities across Canada to develop and construct full-scale timber structures. Founded in Toronto in 2015, the competition is organized by Moses Structural Engineers and is designed to connect classroom learning with the practical realities of design and construction. The 2026 event was hosted at Toronto Metropolitan University and brought together 96 participants from 12 universities. Participants worked in multidisciplinary teams and received guidance from practicing architects, engineers, and construction professionals, creating an environment that emphasized collaboration, rapid design development, and hands-on building.',
-      'The 2026 design brief was titled “Pollinator Landing” and centred on the relationship between bees, other pollinators, food security, and urban communities. Teams were challenged to create small-scale timber structures that would provide habitat-supporting features for pollinators while also serving people through accessible spaces and community seating. The brief encouraged designs that incorporated flowering plants, including native wildflowers, and considered how pollinator-supportive spaces could be introduced into Toronto locations with limited bee presence. The theme extended beyond creating a conventional shelter: it asked students to consider biodiversity, urban habitat loss, the effects of development and paved surfaces, and how a small intervention might contribute to a wider network of pollinator-friendly spaces.',
-      'As a design-build experience, TimberFever connects structural thinking with material selection, constructability, accessibility, and the communication of design ideas. The bee-focused brief highlights how the built environment can be designed to support ecological systems rather than treating landscape and habitat as secondary considerations. It also demonstrates the value of multidisciplinary teamwork: architecture, engineering, and construction perspectives must be brought together to turn a design concept into a buildable structure within a limited timeframe. In a civil engineering portfolio, the experience is relevant to timber design, practical problem-solving, environmental awareness, and communicating design decisions. The specific team concept and my individual contribution should be identified alongside the final design documentation.',
-    ],
-    tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
-    fileUrl: 'https://timberfever.com/',
-    fileType: 'website',
-  },
-];
 
 // -----------------------------------------------------------------------------
 // OTHER ENGINEERING PROJECTS
