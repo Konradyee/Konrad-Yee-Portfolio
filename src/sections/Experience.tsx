@@ -13,7 +13,7 @@ interface ExperienceItem {
 const experiences: ExperienceItem[] = [
   {
     title: 'Bridge Design Specialist',
-    company: 'Engineers in Action — University of Toronto Chapter',
+    company: 'Engineers in Action,  University of Toronto Chapter',
     location: 'Toronto, ON',
     period: 'Sept 2025 – Sept 2026',
     description: [
@@ -48,7 +48,7 @@ const experiences: ExperienceItem[] = [
     highlights: ['100% Incident-free Record'],
   },
   {
-    title: 'Engineering Intern — Civil Infrastructure',
+    title: 'Engineering Intern,  Civil Infrastructure',
     company: 'Green Infrastructure Partners Inc.',
     location: 'North York, ON',
     period: 'Mar 2023 – Jun 2023',
