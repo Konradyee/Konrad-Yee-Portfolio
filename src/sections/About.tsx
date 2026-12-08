@@ -100,39 +100,15 @@ const About = () => {
 
             <div className="space-y-5 text-gray-600 leading-relaxed text-base lg:text-lg">
               <p>
-                I am a Civil Engineering student at the University of
-                Toronto, pursuing a Bachelor of Applied Science with a
-                minor in Business. My academic interests span structural
-                design, infrastructure development, construction
-                management, and sustainable engineering. I am interested
-                in understanding how engineering principles translate
-                into practical solutions that address real-world
-                infrastructure challenges.
+            I am currently a student at the University of Toronto, studying for my Bachelor of Applied Science degree and minoring in business. My areas of interest include structures, Civil Engineering, project management and green engineering. I am keen to investigate and learn more about how theoretical engineering knowledge can be applied to overcome actual Civil Engineering issues.
               </p>
 
               <p>
-                Through academic and project-based experiences, I have
-                explored a range of engineering applications, including
-                solar-related projects, bridge design, and
-                transportation-focused engineering discussions. These
-                experiences have strengthened my analytical thinking,
-                technical problem-solving, and ability to communicate
-                engineering ideas. I have also developed familiarity
-                with tools and methods such as Revit, Excel-based
-                project planning, GIS, and structural analysis.
+                Throughout my degree and projects, I have investigated different engineering sectors for example renewable energy, bridges and transport. I have further enhanced my analytical, technical and explanation skills. My knowledge now also includes software programmes and methodologies such as Revit, excel for managing projects, GIS and structural analysis.
               </p>
 
               <p>
-                This portfolio brings together selected academic and
-                professional work that demonstrates my development as
-                an emerging civil engineer. Each project represents a
-                different aspect of my engineering capabilities,
-                illustrating how I approach technical challenges,
-                evaluate design considerations, and communicate
-                engineering decisions. Together, these experiences
-                reflect my commitment to developing solutions that
-                are technically sound, practical, and responsive to
-                the needs of society.
+               Below is an assortment of both academic and industrial related projects which emphasise my progression as a newly qualified civil engineer. Each project highlights a different area of my engineering knowledge; demonstrating both my problem solving and analysis skills and how I convey my engineering judgement. Overall these projects illustrate my determination to provide suitable, viable and socially aware engineering solutions.
               </p>
             </div>
           </div>
