@@ -230,7 +230,7 @@ const otherProjects: Project[] = [
     category: 'Manufacturing / Design',
     introduction: [
       'This project examines the design and manufacture of an aluminum beverage can through three-dimensional modelling and engineering analysis. A manufactured product must meet functional requirements while also accounting for material use, dimensional requirements, and the practical limits of its production process. The can provides a useful case for considering how geometry and material choice affect both structural performance and manufacturing efficiency.',
-      'The project focuses on material efficiency, manufacturing tolerances, and structural optimization, with SolidWorks identified among the tools used. The analysis connects a digital model with the practical considerations involved in producing a consistent physical product. This entry demonstrates transferable engineering skills in CAD, design evaluation, and the consideration of manufacturing constraints—capabilities that are also valuable when developing civil engineering components and systems.'
+      'The project focuses on material efficiency, manufacturing tolerances, and structural optimization, with SolidWorks identified among the tools used. The analysis connects a digital model with the practical considerations involved in producing a consistent physical product. This entry demonstrates transferable engineering skills in CAD, design evaluation, and the consideration of manufacturing constraints capabilities that are also valuable when developing civil engineering components and systems.'
     ],
     image: `${BASE}projects/Precise Pop Cans.png`,
     tags: ['Manufacturing', '3D Modeling', 'SolidWorks', 'Design Analysis'],
