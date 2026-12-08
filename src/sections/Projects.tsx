@@ -1,16 +1,16 @@
 import { useEffect, useRef } from 'react';
-import { Tag, FileText, ExternalLink } from 'lucide-react';
+import { Tag, FileText, ExternalLink, Building2, Flower2 } from 'lucide-react';
 
 const BASE = import.meta.env.BASE_URL;
 
-type ProjectFileType = 'pdf' | 'pptx' | 'html';
+type ProjectFileType = 'pdf' | 'pptx' | 'html' | 'website';
 
 interface Project {
   title: string;
   category: string;
   /** A two-paragraph portfolio introduction: context/purpose, then technical focus/significance. */
-  introduction: [string, string];
-  image: string;
+  introduction: string[];
+  image?: string;
   tags: string[];
   fileUrl?: string;
   fileType?: ProjectFileType;
@@ -153,6 +153,35 @@ const civilEngineeringProjects: Project[] = [
     fileUrl: `${BASE}projects/Dairy Queen Islington Engineering Observation.pdf`,
     fileType: 'pdf',
   },
+  {
+    title: 'Steel Building Design - CIV312 Steel and Timber Design',
+    category: 'Structural Engineering / Steel Building Design',
+    introduction: [
+      'This term project is part of CIV312: Steel and Timber Design at the University of Toronto during Fall 2026. The project statement assigns the design of a new two-storey steel office building in Québec City, Québec. The proposed building includes office space in its central and north wings, a large open area for events and exhibitions in its south wing, and a rooftop patio intended for informal use and larger gatherings. The reference structure has an overall plan footprint of 30 m by 24 m, with a 4.0 m first storey and a 3.5 m second storey. The project provides an applied setting for using structural engineering principles to design a steel building around defined architectural functions and loading requirements.',
+      'The structural system combines gravity-load-carrying elements with separate lateral-force-resisting systems. Floor and roof loads are transferred through a one-way deck-slab system to joists, girders or trusses, columns, and ultimately the concrete foundation. The north-south lateral system uses braced frames, while the east-west system uses moment-resisting frames. The assignment requires the design to follow the National Building Code of Canada 2020 (NBCC 2020) and CSA S16-24, with specified 350W structural steel and 25 MPa foundation concrete. This creates an opportunity to connect load assessment, structural analysis, member selection, and code-based design within a coordinated building system.',
+      'The project scope includes determining dead, live, snow, and wind effects; evaluating governing load combinations; and selecting structural members for the gravity frames, braced frames, moment-resisting frames, and roof or patio trusses. The final design brief also calls for detailed design of selected beams, columns, braces, trusses, and key steel connections, including a beam-to-column shear-tab connection, a column base plate, and a brace-to-gusset-plate connection. These requirements make the project a broad exercise in structural design, engineering judgment, and technical documentation. The design process connects structural analysis with code-based member selection and the detailing of connections needed to transfer forces safely through the building system.',
+    ],
+    tags: ['Steel Design', 'Structural Analysis', 'NBCC 2020', 'CSA S16-24', 'Gravity Systems', 'Braced Frames', 'Moment Frames', 'Connection Design'],
+  },
+];
+
+// -----------------------------------------------------------------------------
+// TIMBERFEVER DESIGN-BUILD EXPERIENCE
+// -----------------------------------------------------------------------------
+
+const designBuildProjects: Project[] = [
+  {
+    title: 'TimberFever 2026 - Pollinator Landing',
+    category: 'Timber Design / Collaborative Design-Build',
+    introduction: [
+      'TimberFever is an annual design-build competition that brings together architecture and engineering students from universities across Canada to develop and construct full-scale timber structures. Founded in Toronto in 2015, the competition is organized by Moses Structural Engineers and is designed to connect classroom learning with the practical realities of design and construction. The 2026 event was hosted at Toronto Metropolitan University and brought together 96 participants from 12 universities. Participants worked in multidisciplinary teams and received guidance from practicing architects, engineers, and construction professionals, creating an environment that emphasized collaboration, rapid design development, and hands-on building.',
+      'The 2026 design brief was titled “Pollinator Landing” and centred on the relationship between bees, other pollinators, food security, and urban communities. Teams were challenged to create small-scale timber structures that would provide habitat-supporting features for pollinators while also serving people through accessible spaces and community seating. The brief encouraged designs that incorporated flowering plants, including native wildflowers, and considered how pollinator-supportive spaces could be introduced into Toronto locations with limited bee presence. The theme extended beyond creating a conventional shelter: it asked students to consider biodiversity, urban habitat loss, the effects of development and paved surfaces, and how a small intervention might contribute to a wider network of pollinator-friendly spaces.',
+      'As a design-build experience, TimberFever connects structural thinking with material selection, constructability, accessibility, and the communication of design ideas. The bee-focused brief highlights how the built environment can be designed to support ecological systems rather than treating landscape and habitat as secondary considerations. It also demonstrates the value of multidisciplinary teamwork: architecture, engineering, and construction perspectives must be brought together to turn a design concept into a buildable structure within a limited timeframe. In a civil engineering portfolio, the experience is relevant to timber design, practical problem-solving, environmental awareness, and communicating design decisions. The specific team concept and my individual contribution should be identified alongside the final design documentation.',
+    ],
+    tags: ['Timber Construction', 'Design-Build', 'Pollinator Habitat', 'Bee-Friendly Design', 'Accessibility', 'Interdisciplinary Collaboration', 'Sustainable Design'],
+    fileUrl: 'https://timberfever.com/',
+    fileType: 'website',
+  },
 ];
 
 // -----------------------------------------------------------------------------
@@ -294,18 +323,36 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
       ? 'View Presentation'
       : project.fileType === 'html'
         ? 'View Project Portfolio'
-        : 'View Document';
+        : project.fileType === 'website'
+          ? 'Visit TimberFever Website'
+          : 'View Document';
 
   const content = (
     <article className="project-card flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
       {/* Image and category */}
       <div className="relative aspect-[16/10] w-full overflow-hidden bg-slate-100">
-        <img
-          src={project.image}
-          alt={project.title}
-          loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-        />
+        {project.image ? (
+          <img
+            src={project.image}
+            alt={project.title}
+            loading="lazy"
+            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+          />
+        ) : (
+          <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-gradient-to-br from-slate-100 via-slate-200 to-slate-300 px-6 text-center">
+            {project.category.includes('Timber Design') ? (
+              <Flower2 className="h-16 w-16 text-[hsl(var(--navy))]" />
+            ) : (
+              <Building2 className="h-16 w-16 text-[hsl(var(--navy))]" />
+            )}
+            <span className="text-sm font-bold uppercase tracking-[0.2em] text-[hsl(var(--navy))]">
+              {project.title}
+            </span>
+            <span className="max-w-xs text-xs leading-5 text-slate-600">
+              {project.category}
+            </span>
+          </div>
+        )}
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/75 to-transparent p-4 pt-12">
           <span className="inline-flex max-w-full rounded-full bg-[hsl(var(--navy))] px-3 py-1.5 text-xs font-semibold leading-5 text-white whitespace-normal">
             {project.category}
@@ -315,7 +362,7 @@ const ProjectCard = ({ project, index }: { project: Project; index: number }) =>
           <div className="absolute right-4 top-4">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-[hsl(var(--navy))] shadow-sm">
               <FileText className="h-3.5 w-3.5" />
-              {project.fileType.toUpperCase()}
+              {project.fileType === 'website' ? 'WEBSITE' : project.fileType.toUpperCase()}
             </span>
           </div>
         )}
@@ -457,34 +504,38 @@ const Projects = () => {
               the built environment. Across these projects, I have explored
               structural design, transportation safety, water resources,
               geotechnical modelling, site planning, construction management,
-              and environmental systems. The projects vary in scale and
-              application, but each provides an opportunity to communicate an
-              engineering problem, describe the approach taken, and identify
-              the technical considerations that shape a proposed solution.
+              environmental systems, and the design of steel and timber
+              structures. The projects vary in scale and application, but
+              each provides an opportunity to communicate an engineering
+              problem, describe the approach taken, and identify the technical
+              considerations that shape a proposed solution.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
               The civil engineering projects form the core of this portfolio.
               They include work on pedestrian and bridge infrastructure,
               watershed and precipitation analysis, geological modelling,
-              structural design, site observation, construction safety, and
-              urban resource systems. Together, they illustrate different
-              ways that civil engineers assess existing conditions, use
-              engineering tools, interpret technical information, and develop
-              recommendations or design documentation for infrastructure and
-              the built environment.
+              structural design, steel building design, site observation,
+              construction safety, and urban resource systems. The CIV312
+              Steel and Timber Design term project adds a building-scale
+              structural design example, covering gravity systems, lateral
+              frames, member selection, and steel connections under Canadian
+              design standards.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
               The additional engineering projects broaden this picture through
               examples from mechanical and structural design, materials
               selection, manufacturing, environmental communication,
-              robotics, and research. These projects are presented as
-              complementary experiences that develop transferable abilities
-              such as modelling, analysis, design iteration, fabrication,
-              problem-solving, and technical communication. The portfolio is
-              intended to show not only the range of topics I have explored,
-              but also the common engineering habits that connect them:
-              defining requirements, evaluating alternatives, communicating
-              results, and considering how a design or analysis will be used.
+              robotics, and research. A separate design-build section presents
+              TimberFever 2026 and its Pollinator Landing theme, which linked
+              timber construction with bee habitat, urban biodiversity,
+              accessibility, and community use. Together, these experiences
+              develop transferable abilities such as modelling, analysis,
+              design iteration, fabrication, problem-solving, and technical
+              communication. The portfolio is intended to show both the range
+              of topics explored and the common engineering habits that connect
+              them: defining requirements, evaluating alternatives,
+              communicating results, and considering how a design or analysis
+              will be used.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
               Each entry includes a project-specific introduction, its
@@ -520,6 +571,27 @@ const Projects = () => {
           </div>
         </div>
 
+        {/* TimberFever / design-build experience */}
+        <div className="mb-20">
+          <div className="reveal mb-9 flex items-center gap-4">
+            <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[hsl(var(--gold))] to-transparent" />
+            <h3 className="text-center text-2xl font-bold text-[hsl(var(--navy))] md:text-3xl">
+              TimberFever & Design-Build Experience
+            </h3>
+            <div className="h-px flex-1 bg-gradient-to-r from-transparent via-[hsl(var(--gold))] to-transparent" />
+          </div>
+
+          <div className="grid items-stretch gap-7 md:grid-cols-2 lg:grid-cols-3">
+            {designBuildProjects.map((project, index) => (
+              <ProjectCard
+                key={project.title}
+                project={project}
+                index={index + civilEngineeringProjects.length}
+              />
+            ))}
+          </div>
+        </div>
+
         {/* Other engineering projects */}
         <div>
           <div className="reveal mb-9 flex items-center gap-4">
@@ -535,7 +607,7 @@ const Projects = () => {
               <ProjectCard
                 key={project.title}
                 project={project}
-                index={index + civilEngineeringProjects.length}
+                index={index + civilEngineeringProjects.length + designBuildProjects.length}
               />
             ))}
           </div>
