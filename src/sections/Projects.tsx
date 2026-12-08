@@ -497,53 +497,16 @@ const Projects = () => {
 
           <div className="mx-auto max-w-4xl space-y-5 text-left">
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
-              My engineering work reflects an interest in understanding how
-              technical analysis and design can address practical problems in
-              the built environment. Across these projects, I have explored
-              structural design, transportation safety, water resources,
-              geotechnical modelling, site planning, construction management,
-              environmental systems, and the design of steel and timber
-              structures. The projects vary in scale and application, but
-              each provides an opportunity to communicate an engineering
-              problem, describe the approach taken, and identify the technical
-              considerations that shape a proposed solution.
+              I am interested in applying engineering analysis and design to real world situations. Within my portfolio of engineering projects have been structural, transport, water, geotechnical, land use, construction and environmental engineering in addition to steel and wood design. Although the nature and size of the projects differ, they all allow me to explain an issue, along with my method of investigation and analyse the engineering factors which influence the solution.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
-              The civil engineering projects form the core of this portfolio.
-              They include work on steel building design, timber design-build
-              experience, pedestrian and bridge infrastructure, watershed and
-              precipitation analysis, geological modelling, site planning,
-              construction safety, and urban resource systems. The CIV312
-              Steel and Timber Design term project demonstrates building-scale
-              structural design, including roof-truss calculations, gravity
-              systems, lateral frames, and the broader coordination of a steel
-              building design. TimberFever 2026 adds a practical construction
-              perspective through its Pollinator Landing theme, connecting
-              timber construction with bee habitat, urban biodiversity,
-              accessibility, and community use.
+              Civil engineering is an important area within this portfolio. Projects include steel and timber design and build, footway and bridge design, catchment and rainfall assessment, geotechnical analysis, land development, construction health and safety and city services. CIV312 Steel and Timber Design shows large scale structural design, such as roof trusses, vertical and horizontal framing and overall steel design integration. TimberFever 2026 provides an industry context to the Timber project focussing on ‘Pollinator Landing’ – integrating timber with bee homes and therefore increasing urban wildlife, inclusivity and community engagement.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
-              The additional engineering projects broaden this picture through
-              examples from mechanical and structural design, materials
-              selection, manufacturing, environmental communication,
-              robotics, and research. Together, these experiences develop
-              transferable abilities such as modelling, analysis, design
-              iteration, fabrication, problem-solving, and technical
-              communication. The portfolio is intended to show both the range
-              of topics explored and the common engineering habits that connect
-              them: defining requirements, evaluating alternatives,
-              communicating results, and considering how a design or analysis
-              will be used.
+            Further projects are available in fields including mechanical and civil engineering, materials and production, environmental awareness, robotics and research. They help foster valuable skills such as modelling, analysis, designing, producing and problem solving along with effective communication. This portfolio aims to demonstrate the variety of fields that can be studied and the shared approaches which are utilised across disciplines. These consist of; requirement specification, option appraisal, dissemination and consideration of application for designs/analyses.
             </p>
             <p className="text-base leading-8 text-slate-600 md:text-lg md:leading-9">
-              Each entry includes a project-specific introduction, its
-              technical focus, and links to the available supporting work.
-              The introductions provide context for interpreting each item
-              and explain its relevance to my developing engineering skills.
-              Where a project was completed collaboratively, the final
-              portfolio should also identify the specific work contributed by
-              each team member so that the reader can distinguish the overall
-              project outcome from my individual responsibilities.
+              Alongside each portfolio item there should be an introduction relating to and describing the nature of the project. This will enable someone to understand and analyse the portfolio items and recognise how they relate to my building of engineering knowledge. For group projects, the end portfolio should also outline everybody’s particular contributions to enable the reader to recognise what the whole group has achieved and to separately recognise my own role within the project.
             </p>
           </div>
         </div>
@@ -599,14 +562,13 @@ const Projects = () => {
             Developing an Engineering Perspective
           </h3>
           <p className="mt-5 text-base leading-8 text-slate-600 md:text-lg md:leading-9">
-            Taken together, these projects provide a record of technical
-            exploration across several areas of engineering. They show how
-            design, analysis, modelling, observation, and communication can
-            be applied to different types of problems. As I continue to
-            develop as a civil engineer, I will use these experiences as a
-            foundation for more advanced work and a clearer understanding of
-            the responsibilities involved in planning, designing, and
-            improving infrastructure.
+            Overall these projects illustrate my investigation into various
+engineering disciplines. It shows how design, analysis, modelling
+and observation can be used to solve a range of problems. As I
+progress in my role as a civil engineer, I will build on these
+project experiences to undertake further sophisticated work and
+develop a better awareness of the duties associated with the
+planning, design and enhancement of infrastructure.
           </p>
         </div>
       </div>
